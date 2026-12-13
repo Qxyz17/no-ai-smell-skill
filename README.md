@@ -1,0 +1,21 @@
+# No AI smell skill
+
+给 Agent 用的写作与前端规则：去掉文本里的 AI 模板痕迹，约束注释、排版和 React 界面输出。仓库根目录的 `SKILL.md` 就是技能本体。
+
+## 安装
+
+克隆到任意一个 DSH 扫描的 skills 目录，目录名用 `no-ai-smell`：
+
+```powershell
+git clone https://github.com/Qxyz17/no-ai-smell-skill.git "$HOME\.agents\skills\no-ai-smell"
+```
+
+也可以放进项目的 `.dsh/skills/no-ai-smell` 或 `.agents/skills/no-ai-smell`，以及用户目录的 `~/.dsh/skills/no-ai-smell`。DSH 自动发现，新会话即可加载。
+
+## 用法
+
+用户说“太 AI 了”“去 AI 味”“改得像人写的”“remove AI smell”时加载；没明确提出就不改写，其余规则照常默认执行。
+
+## 文件
+
+- `SKILL.md`：frontmatter 加全部规则。
