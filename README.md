@@ -19,3 +19,7 @@ git clone https://github.com/Qxyz17/no-ai-smell-skill.git "$HOME\.agents\skills\
 ## 文件
 
 - `SKILL.md`：frontmatter 加全部规则。
+
+## 许可
+
+Apache License 2.0
