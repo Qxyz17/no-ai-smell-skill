@@ -14,7 +14,7 @@ git clone https://github.com/Qxyz17/no-ai-smell-skill.git "$HOME\.agents\skills\
 
 ## 用法
 
-用户说“太 AI 了”“去 AI 味”“改得像人写的”“remove AI smell”时加载；没明确提出就不改写，其余规则照常默认执行。
+用户说“太 AI 了”“去 AI 味”“改得像人写的”“remove AI smell”时加载；没明确提这些词时，Humanizer-zh 那部分规则也默认自动执行。
 
 ## 文件
 
