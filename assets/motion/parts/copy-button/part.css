@@ -1,0 +1,22 @@
+[data-part='copy-button'] code {
+  font-size: 1.15rem;
+  letter-spacing: 0.03em;
+}
+[data-part="copy-button"] button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .55em;
+}
+
+[data-part="copy-button"] button svg { width: 1.15em; height: 1.15em; flex: none; }
+[data-part="copy-button"] [role="status"] { flex-basis: 100%; min-height: 1lh; }
+[data-part="copy-button"] [hidden] + [role="status"] { display: none; }
+
+
+[data-part="copy-button"] [hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  [data-part="copy-button"] *, [data-part="copy-button"] *::before, [data-part="copy-button"] *::after {
+    transition-duration: 0s !important;
+  }
+}
