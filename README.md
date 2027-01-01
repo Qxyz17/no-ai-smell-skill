@@ -18,8 +18,8 @@ git clone https://github.com/Qxyz17/no-ai-smell-skill.git "$HOME\.agents\skills\
 
 ## 文件
 
-- `SKILL.md`：frontmatter 加 No AI smell 自有规则、Humanizer-zh、Taste Skill 2.6、demolab。
-- `deepseek-stack.md`：从 `SKILL.md` 迁出的 deepseek-stack 规则原文。
+- `SKILL.md`：frontmatter 加 No AI smell 自有规则、Humanizer-zh、Taste Skill 2.6。
+- `demolab/`：来自 google-gemini/demolab 的四个独立技能，原目录结构和脚本、参考文件都保留，入口是 `demolab/skills/<name>/SKILL.md`，许可证在 `demolab/LICENSE`。
 
 ## 许可
 
